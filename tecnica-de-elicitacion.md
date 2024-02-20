@@ -1,0 +1,1 @@
+CUESTIONARIO O ENCUESTAS : quisimos inclinarnos por esta técnica de e-licitación ya que el proyecto que quiere realizar nuestro cliente es un juego de preguntas en una pagina web ,para ello requerimos de varias reuniones con el cliente para poder ponernos de acuerdo con el diseño que le podíamos ofrecer y aterrizar en planos la idea que nuestro cliente nos describió.
