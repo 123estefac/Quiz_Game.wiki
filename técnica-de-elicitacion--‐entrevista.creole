@@ -1,0 +1,8 @@
+Se realizo una entrevista con el cliente y se plantearon los siguientes detalles 
+1 el cliente nos planteo que quería un juego de preguntas y respuestas donde el usuario pueda poner a pruebas sus conocimientos sobre diversos temas   
+2 quiere que la pagina sea interactiva que contenga imágenes relativas a capitales de los países 
+3 que tenga un botón la cual se llame corregir y este permita arrojar el resultado de las respuestas acertadas y así el usuario pueda motivarse mas
+4 colocarle un botón que especifique un nuevo intento para el usuario 
+5 que la pagina web a la hora de responder tenga un estilo muy interactivo sobre si respondí correcto muestre verde y si es incorrecto muestre rojo
+6 que tenga diversos botones para chequear la redes sociales como YouTube, Facebook e Instagram
+7 mientras el usuarios pase el cursos sobre una opción este vaya cambiando de color 
