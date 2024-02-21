@@ -1,4 +1,4 @@
-. por que nada mas de ese tema capital.
+. por que nada mas de ese tema capital
 . cual es objetivo general 
 . cuantos países 
 . cual seria la interfaz 
