@@ -9,6 +9,8 @@ Los jugadores pueden elegir entre diferentes categorías entre ellos Capitales d
 Los jugadores podrán elegir entre diferentes niveles entre ellos fácil, medio y difícil 
 .Preguntas y respuestas:
 El juego debe mostrar preguntas y opciones múltiples de respuestas
+.Opciones de respuestas:
+Proporcionar opciones de respuestas para cada pregunta
 .Marcador y Puntuación:
 Mostrar las puntuación del jugador cuando finalice el juego 
 .Interfaz Básica:
