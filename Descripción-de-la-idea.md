@@ -1,0 +1,1 @@
+El juego de pregunta y respuestas va a tener mucha dinámica para que el cliente y los usuarios tengan una mayor facilidad de acceder y así poner a prueba los conocimientos de los participantes
