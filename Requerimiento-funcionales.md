@@ -8,7 +8,7 @@ debe autenticarse para así guardar su progreso en el juego
 
 los usuarios podrán iniciar sesión desde sus cuentas 
 
--Selección de categorías:
+- Selección de categorías:
 
 Los jugadores pueden elegir entre diferentes categorías entre ellos Capitales de pises, Tecnología y Comida 
 
