@@ -1,4 +1,5 @@
 Registro y autenticación:
+
 los usuarios deben poder registrarse en el juego 
 debe autenticarse para así guardar su progreso en el juego 
 .Inicio de sesión:
