@@ -7,5 +7,13 @@ los usuarios podrán iniciar sesión desde sus cuentas
 Los jugadores pueden elegir entre diferentes categorías entre ellos Capitales de pises, Tecnología y Comida 
 .Selección de nivel:
 Los jugadores podrán elegir entre diferentes niveles entre ellos fácil, medio y difícil 
-.
+.Preguntas y respuestas:
+El juego debe mostrar preguntas y opciones múltiples de respuestas
+.Marcador y Puntuación:
+Mostrar las puntuación del jugador cuando finalice el juego 
+.Interfaz Básica:
+Pantalla de inicio con opciones para comenzar el juego
+Pantalla de resultados al final del juego
+
+  
  
