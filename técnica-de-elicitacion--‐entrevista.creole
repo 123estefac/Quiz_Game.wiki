@@ -1,6 +1,6 @@
 Se realizo una entrevista con el cliente y se plantearon los siguientes detalles :
 
-1-el cliente nos planteo que quería un juego de 10 preguntas y respuestas donde el usuario pueda poner a prueba sus conocimientos sobre diversos temas. 
+1-el cliente nos planteo que quería un juego de 5 preguntas y respuestas donde el usuario pueda poner a prueba sus conocimientos sobre diversos temas. 
   
 2-quiere que la pagina sea interactiva, que contenga imágenes relativas a capitales de los países. 
 
