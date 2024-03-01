@@ -1,2 +1,2 @@
-El juego de pregunta y respuestas va a tener mucha dinámica para que el cliente y los usuarios tengan una mayor facilidad de acceder y así poner a prueba los conocimientos de los participantes.
+El juego de preguntas y respuestas va a tener mucha dinámica para que el cliente y los usuarios tengan una mayor facilidad de acceder y así poner a prueba los conocimientos de los participantes.
 nuestro cliente nos plantío hacer un proyecto que fuera educativo e interactivo para el usuario y le propusimos un juego de preguntas y respuestas.
